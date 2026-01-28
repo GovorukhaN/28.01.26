@@ -1,0 +1,11 @@
+cat > .gitignore << 'EOF'
+# PHP .gitignore
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+EOF
